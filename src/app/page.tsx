@@ -75,6 +75,7 @@ export default function LandingPage() {
           imageAlt="Hotel The Meera building exterior view"
           useInvertedBackground={false}
           mediaAnimation="slide-up"
+          metricsAnimation="slide-up"
         />
       </div>
 
@@ -189,7 +190,7 @@ export default function LandingPage() {
             {
               id: "5",              title: "Can I host my wedding or event here?",              content: "Absolutely! Our event halls accommodate 50-500+ guests with full catering, décor, and coordination services. Contact our events manager to plan your special day."},
             {
-              id: "6",              title: "How far is the railway station?",              content: "Raebareli railway station is just 8 km away, approximately 15-20 minutes by car. We can arrange airport/station transfers on request."},
+              id: "6",              title: "How far is the railway station?",              content: "Raebareli railway station is just 8 km away, approximately 15-20 minutes by car. We can arrange airport/station transfers on request."}
           ]}
           ctaTitle="Ready to Book Your Stay?"
           ctaDescription="Contact us today for instant booking, event inquiries, or special group rates. Our team is available 24/7."
